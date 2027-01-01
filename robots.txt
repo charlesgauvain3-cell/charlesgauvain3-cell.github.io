@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /images/
+Disallow: /Suivi-des-actes.csv
+Disallow: /README.md
